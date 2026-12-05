@@ -16,3 +16,6 @@ venv/
 
 # Logs
 *.log
+
+# Vendored dependencies (local for catalyst deploy)
+vendor/
