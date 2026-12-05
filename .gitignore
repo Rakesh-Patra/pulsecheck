@@ -4,3 +4,15 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Catalyst local state
+.catalystrc
+.catalyst/
+
+# Logs
+*.log
